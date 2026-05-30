@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GAHJ930804HPLRRN01
+GAHJ930804HPLRRN01
